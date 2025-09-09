@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>24115799d_drink Ordering Form</title>
+    </head>
+    <body>
+        <header>
+            <h1>Drink Ordering Form</h1>
+        </header>
+
+        <nav>
+            <ul>
+                <li>
+                    <a href="index.html">Home</a>
+                </li>
+                <li class="currentPage">
+                    <a href="order.html">Ordering</a>
+                </li>
+                <li>
+                    <a href="#">Menu</a>
+                </li>
+            </ul>
+        </nav>
+
+        <main>
+            <div>
+                <form action="#" method="post">
+                    <div class="name-input">
+                        <label for="Name">
+                            Name:
+                        </label>
+                        <input type="text", id="name", name="name" required>
+
+                    </div>
+
+                    <div class="drink-select">
+                        <label for="drink">
+                            Drink:
+                        </label>
+                        <select name="drink" id="drink">
+                            <option value="Bubble-Milktea">Bubble Milktea</option>
+                            <option value="Iced-Latte">Iced Latte</option>
+                            <option value="Pineapple-Juice">Pineapple Juice</option>
+                        </select>
+                        <div class="size-select">
+                            <label for="size">Size:</label>
+                            <input type="radio" name="size" id="small"> <label for="small">Small</label>
+                            <input type="radio" name="size" id="medium"> <label for="medium">Medium</label>
+                            <input type="radio" name="size" id="large"> <label for="large">Large</label>
+
+                        </div>
+                        <div class="submission">
+                            <input type="submit" value="Place Order">
+                        </div>
+                    </div>
+                </form>
+            </div>
+        </main>
+        
+        <footer>
+            <h5>© &#60;24115799d&#62; &#60;WongHoMing&#62; — EIE4432 Lab 1 Project</h5>
+        </footer>
+    </body>
+</html>
+<link rel="stylesheet" href="styles/order.css">
